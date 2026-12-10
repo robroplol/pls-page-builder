@@ -24,7 +24,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        if (config('app.env') == 'production') {
+        // Azure terminates HTTPS before requests reach Laravel, so force https
+        // URLs on every deployed environment (production and staging).
+        if (! app()->environment('local')) {
             URL::forceScheme('https');
         }
         $this->configureDefaults();
