@@ -1,12 +1,16 @@
 {
   "resources/css/app.css": {
-    "file": "assets/app-CYBnnU1x.css",
+    "file": "assets/app-D6LvE6Iq.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
     "names": [
       "app.css"
     ]
+  },
+  "resources/images/mv-bg-grad.svg": {
+    "file": "assets/mv-bg-grad-BAALpUsC.svg",
+    "src": "resources/images/mv-bg-grad.svg"
   },
   "resources/js/app.js": {
     "file": "assets/app-BTpUwBq-.js",

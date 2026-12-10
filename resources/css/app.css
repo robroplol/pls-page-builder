@@ -29,6 +29,11 @@
     --color-accent-foreground: var(--color-white);
 } */
 
+/* Michigan Virtual brand font. Loaded in partials/head.blade.php. */
+@theme {
+    --font-sans: 'Figtree', 'Roboto', 'Noto Sans', 'Helvetica', 'Aptos', ui-sans-serif, system-ui, sans-serif;
+}
+
 @custom-variant dark (&:where(.dark, .dark *));
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
@@ -59,7 +64,7 @@ select:focus[data-flux-control] {
 
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-sans);
 }
 
 /* Common Component Styles */
@@ -1147,6 +1152,22 @@ ui-sidebar-toggle svg {
 
 button#save-page {
   @apply bg-ada-orange text-white hover:bg-dark-gray;
+}
+
+/* Michigan Virtual brand gradient background (matches the michiganvirtual.org/brand
+   hero): off-white base with the blurred color band along the bottom edge. */
+.mv-gradient-bg {
+  background-color: #fafafa;
+  background-image: url('../images/mv-bg-grad.svg');
+  background-position: center bottom;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@media print {
+  .mv-gradient-bg {
+    background: #fff !important;
+  }
 }
 
 /* \[:where(&)\]:size-4 {

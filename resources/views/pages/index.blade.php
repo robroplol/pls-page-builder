@@ -1,7 +1,7 @@
 <x-layouts::app :title="__('All Pages')">
     <div class="p-6">
         <div class="flex justify-between items-center mb-6">
-            <h1 class="text-3xl font-bold">All Pages</h1>
+            <h1 class="text-3xl font-bold text-black-teal">All Pages</h1>
             <a href="{{ route('pages.create') }}" class="px-4 py-2 bg-ada-orange text-white rounded hover:bg-blue-700">
                 Create New Page
             </a>
