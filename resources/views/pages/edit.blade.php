@@ -1,8 +1,8 @@
 <x-layouts::app :title="__('Edit Page - ' . $page->title)" class="">
     <div class="p-4" data-page-id="{{ $page->id }}">
         <div class="mb-4 flex justify-between items-center">
-            <a href="{{ route('home') }}" class="text-blue-600 hover:underline">
-                ← Back to All Pages
+            <a href="{{ route('home') }}" class="text-ada-orange hover:underline">
+                ← Back to all pages
             </a>
             <button id="save-page" class="px-4 py-2 rounded ">
                 Save Changes

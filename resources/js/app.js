@@ -414,7 +414,7 @@ setTimeout(() => {
           <div class="flex justify-between items-center mb-2">
             <h4 class="text-sm font-medium">Card ${index + 1}</h4>
             <div class="flex">
-              <button class="move-card text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+              <button class="move-card text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                 </svg>
@@ -439,7 +439,7 @@ setTimeout(() => {
           iconDiv.innerHTML = `
             <label class="block mb-1 text-sm">Icon URL</label>
             <input type="text" class="block-input w-full p-2 border rounded" value="${iconURL}" data-field="card-icon">
-            <p class="text-xs text-gray-500 mt-1">Full URL to the icon image</p>
+            <p class="text-xs text-light-gray mt-1">Full URL to the icon image</p>
           `;
           cardItem.appendChild(iconDiv);
           
@@ -627,7 +627,7 @@ setTimeout(() => {
           <div class="flex justify-between items-center mb-2">
             <h4 class="text-sm font-medium">Panel ${index + 1}</h4>
             <div class="flex">
-              <button class="move-panel text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+              <button class="move-panel text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                 </svg>
@@ -652,7 +652,7 @@ setTimeout(() => {
           iconDiv.innerHTML = `
             <label class="block mb-1 text-sm">Icon URL (optional)</label>
             <input type="text" class="block-input w-full p-2 border rounded" value="${iconURL}" data-field="panel-icon">
-            <p class="text-xs text-gray-500 mt-1">Full URL to the icon image</p>
+            <p class="text-xs text-light-gray mt-1">Full URL to the icon image</p>
           `;
           panelItem.appendChild(iconDiv);
           
@@ -842,9 +842,9 @@ setTimeout(() => {
           // Item header
           timelineItem.innerHTML = `
             <div class="flex justify-between items-center mb-2">
-              <h4 class="text-sm font-medium">Timeline Item ${index + 1}</h4>
+              <h4 class="text-sm font-medium">Timeline item ${index + 1}</h4>
               <div class="flex">
-                <button class="move-timeline-item text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                <button class="move-timeline-item text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                   <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                   </svg>
@@ -875,7 +875,7 @@ setTimeout(() => {
           cardsContainer.innerHTML = `
             <label class="block mb-1 text-sm">Cards</label>
             <div class="timeline-cards border p-2 rounded"></div>
-            <button class="add-timeline-card mt-2 px-3 py-1 bg-gray-200 text-gray-700 rounded text-sm hover:bg-gray-300 focus:outline-none flex items-center">
+            <button class="add-timeline-card mt-2 px-3 py-1 bg-gray-200 text-black-teal rounded text-sm hover:bg-gray-300 focus:outline-none flex items-center">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
                 <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
               </svg>
@@ -904,7 +904,7 @@ setTimeout(() => {
               <div class="flex justify-between items-center mb-2">
                 <h5 class="text-xs font-medium">Card ${cardIndex + 1}</h5>
                 <div class="flex">
-                  <button class="move-timeline-card text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                  <button class="move-timeline-card text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                     </svg>
@@ -1037,9 +1037,9 @@ setTimeout(() => {
           // Item header
           timelineItem.innerHTML = `
             <div class="flex justify-between items-center mb-2">
-              <h4 class="text-sm font-medium">Timeline Item ${index + 1}</h4>
+              <h4 class="text-sm font-medium">Timeline item ${index + 1}</h4>
               <div class="flex">
-                <button class="move-timeline-item text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                <button class="move-timeline-item text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                   <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                   </svg>
@@ -1061,7 +1061,7 @@ setTimeout(() => {
             <div class="timeline-cards-container mb-2 hidden">
               <label class="block mb-1 text-sm">Cards</label>
               <div class="timeline-cards border p-2 rounded"></div>
-              <button class="add-timeline-card mt-2 px-3 py-1 bg-gray-200 text-gray-700 rounded text-sm hover:bg-gray-300 focus:outline-none flex items-center">
+              <button class="add-timeline-card mt-2 px-3 py-1 bg-gray-200 text-black-teal rounded text-sm hover:bg-gray-300 focus:outline-none flex items-center">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
                   <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
                 </svg>
@@ -1184,7 +1184,7 @@ setTimeout(() => {
           <div class="flex justify-between items-center mb-2">
             <h4 class="text-sm font-medium">Tab ${index + 1}</h4>
             <div class="flex">
-              <button class="move-tab text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+              <button class="move-tab text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                 </svg>
@@ -1199,7 +1199,7 @@ setTimeout(() => {
           <div class="mb-2">
             <label class="block mb-1 text-sm">Tab Title</label>
             <input type="text" class="block-input w-full p-2 border rounded" value="${tabTitle}" data-field="tab-title">
-            <p class="text-xs text-gray-500 mt-1">Keep titles short (2-3 words recommended)</p>
+            <p class="text-xs text-light-gray mt-1">Keep titles short (2-3 words recommended)</p>
           </div>
           <div class="mb-2">
             <label class="block mb-1 text-sm">Tab Content</label>
@@ -1364,7 +1364,7 @@ setTimeout(() => {
           <div class="flex justify-between items-center mb-2">
             <h4 class="text-sm font-medium">Row ${rowIndex + 1}</h4>
             <div class="flex">
-              <button class="move-row text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+              <button class="move-row text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                 </svg>
@@ -2397,7 +2397,7 @@ setTimeout(() => {
         items.forEach((item, index) => {
           const itemHeader = item.querySelector('h4');
           if (itemHeader) {
-            itemHeader.textContent = `Timeline Item ${index + 1}`;
+            itemHeader.textContent = `Timeline item ${index + 1}`;
           }
         });
         
@@ -2520,7 +2520,7 @@ setTimeout(() => {
     
     // Move card button
     const moveCardBtn = document.createElement('button');
-    moveCardBtn.className = 'move-timeline-card text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move';
+    moveCardBtn.className = 'move-timeline-card text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move';
     moveCardBtn.title = 'Drag to reorder';
     moveCardBtn.innerHTML = `
       <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -2619,7 +2619,7 @@ setTimeout(() => {
       remainingItems.forEach((item, index) => {
         const itemHeader = item.querySelector('h4');
         if (itemHeader) {
-          itemHeader.textContent = `Timeline Item ${index + 1}`;
+          itemHeader.textContent = `Timeline item ${index + 1}`;
         }
       });
       
@@ -2666,14 +2666,14 @@ setTimeout(() => {
     
     const itemTitle = document.createElement('h4');
     itemTitle.className = 'text-sm font-medium';
-    itemTitle.textContent = `Timeline Item ${itemNumber}`;
+    itemTitle.textContent = `Timeline item ${itemNumber}`;
     
     const controlsDiv = document.createElement('div');
     controlsDiv.className = 'flex';
     
     // Move button
     const moveBtn = document.createElement('button');
-    moveBtn.className = 'move-timeline-item text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move';
+    moveBtn.className = 'move-timeline-item text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move';
     moveBtn.title = 'Drag to reorder';
     moveBtn.innerHTML = `
       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -2746,7 +2746,7 @@ setTimeout(() => {
     
     // Add card button
     const addCardBtn = document.createElement('button');
-    addCardBtn.className = 'add-timeline-card mt-2 px-3 py-1 bg-gray-200 text-gray-700 rounded text-sm hover:bg-gray-300 focus:outline-none flex items-center';
+    addCardBtn.className = 'add-timeline-card mt-2 px-3 py-1 bg-gray-200 text-black-teal rounded text-sm hover:bg-gray-300 focus:outline-none flex items-center';
     addCardBtn.innerHTML = `
       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
         <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
@@ -2902,7 +2902,7 @@ setTimeout(() => {
 
     // Move button
     const moveBtn = document.createElement('button');
-    moveBtn.className = 'move-panel text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move';
+    moveBtn.className = 'move-panel text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move';
     moveBtn.title = 'Drag to reorder';
     moveBtn.innerHTML = `
       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -2976,7 +2976,7 @@ setTimeout(() => {
     });
     
     const iconHelp = document.createElement('p');
-    iconHelp.className = 'text-xs text-gray-500 mt-1';
+    iconHelp.className = 'text-xs text-light-gray mt-1';
     iconHelp.textContent = 'Full URL to the icon image';
     
     iconDiv.appendChild(iconLabel);
@@ -3137,7 +3137,7 @@ setTimeout(() => {
     
     // Move button
     const moveBtn = document.createElement('button');
-    moveBtn.className = 'move-tab text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move';
+    moveBtn.className = 'move-tab text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move';
     moveBtn.title = 'Drag to reorder';
     moveBtn.innerHTML = `
       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -3188,7 +3188,7 @@ setTimeout(() => {
     });
     
     const titleHelp = document.createElement('p');
-    titleHelp.className = 'text-xs text-gray-500 mt-1';
+    titleHelp.className = 'text-xs text-light-gray mt-1';
     titleHelp.textContent = 'Keep titles short (2-3 words recommended)';
     
     titleDiv.appendChild(titleLabel);
@@ -3510,7 +3510,7 @@ setTimeout(() => {
     
     // Move button
     const moveBtn = document.createElement('button');
-    moveBtn.className = 'move-row text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move';
+    moveBtn.className = 'move-row text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move';
     moveBtn.title = 'Drag to reorder';
     moveBtn.innerHTML = `
       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -3794,7 +3794,7 @@ setTimeout(() => {
     
     // Move button
     const moveBtn = document.createElement('button');
-    moveBtn.className = 'move-card text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move';
+    moveBtn.className = 'move-card text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move';
     moveBtn.title = 'Drag to reorder';
     moveBtn.innerHTML = `
       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -3890,7 +3890,7 @@ setTimeout(() => {
       });
       
       const iconHelp = document.createElement('p');
-      iconHelp.className = 'text-xs text-gray-500 mt-1';
+      iconHelp.className = 'text-xs text-light-gray mt-1';
       iconHelp.textContent = 'Full URL to the icon image';
       
       iconDiv.appendChild(iconLabel);
@@ -3961,7 +3961,7 @@ setTimeout(() => {
   function checkEmptyBlocks() {
     // Add back the empty state message if no blocks
     if (!sortableBlocks.querySelector('.block-item')) {
-      sortableBlocks.innerHTML = '<div class="text-center text-gray-500">Add components from the selector above</div>';
+      sortableBlocks.innerHTML = '<div class="text-center text-light-gray">Add components from the selector above</div>';
     }
   }
 
@@ -5548,7 +5548,7 @@ ${imageAttribution ? `<p class="text-sm">${imageAttribution}</p>` : ''}</div>`;
     // Check if blocks area is empty and show message
     function checkEmptyBlocks() {
         if (!sortableBlocks.querySelector('.block-item')) {
-            sortableBlocks.innerHTML = '<div class="text-center text-gray-500">Add components from the selector above</div>';
+            sortableBlocks.innerHTML = '<div class="text-center text-light-gray">Add components from the selector above</div>';
         }
     }
 

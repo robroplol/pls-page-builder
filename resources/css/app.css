@@ -1123,12 +1123,80 @@ body {
 }
 
 
-button, .block-highlight h3, #sortable-blocks h4, #sortable-blocks label, #sortable-blocks span {
+/* ==========================================================================
+   Brand text standards (michiganvirtual.org/brand)
+   - Default text: Black Teal #091d20
+   - Headings: Dark Teal #115e6e (h1, h2) and Deep Teal #093c44 (h3 to h6)
+   - Secondary info (hints, meta, captions): Light Gray #6d6e71
+   - Links/CTAs: A11y Orange #a84c2a. Regular Orange #f7941e fails WCAG AA
+     contrast as text on white (2.28:1), so it isn't used for text.
+   ========================================================================== */
+/* Element defaults go in the base layer so utility classes (text-light-gray,
+   text-white, ...) on an element still win. */
+@layer base {
+  /* [data-flux-main] rather than body: the dark sidebar inherits white text
+     from <html class="dark">, and a body color would override that. */
+  [data-flux-main],
+  button, label, input, textarea, p,
+  #sortable-blocks label, #sortable-blocks span {
+    color: #091d20;
+  }
+
+  h1, h2 {
+    color: #115e6e;
+  }
+
+  h3, h4, h5, h6 {
+    color: #093c44;
+  }
+}
+
+/* Flux sets its text colors with utility classes, so these stay unlayered
+   to override them. */
+[data-flux-heading] {
+  color: #115e6e;
+}
+
+[data-flux-label] {
   color: #091d20;
 }
 
-input, h2, p, textarea {
-  @apply text-black-teal;
+[data-flux-subheading],
+[data-flux-text] {
+  color: #6d6e71;
+}
+
+[data-flux-link] {
+  color: #a84c2a;
+  text-decoration-color: currentColor;
+}
+
+[data-flux-link]:hover,
+[data-flux-link]:focus-visible {
+  color: #091d20;
+}
+
+/* Brand text color utilities, repeated unlayered on purpose. The Tailwind 2 CDN
+   stylesheet in partials/head is unlayered, and its reset (a, button
+   { color: inherit }) beats Tailwind 4's layered utilities, so without these
+   text-ada-orange on a link or text-light-gray on a button does nothing. */
+.text-black-teal { color: #091d20; }
+.text-light-gray { color: #6d6e71; }
+.text-ada-orange { color: #a84c2a; }
+.hover\:text-black-teal:hover { color: #091d20; }
+
+/* Primary call-to-action buttons (Flux variant="primary" on the auth screens).
+   Same treatment as button#save-page: A11y Orange, white text, Dark Gray on hover. */
+.mv-cta {
+  background-color: #a84c2a;
+  color: #fff;
+  border-color: transparent;
+}
+
+.mv-cta:hover,
+.mv-cta:focus-visible {
+  background-color: #414042;
+  color: #fff;
 }
 
 .rich-text-editor {

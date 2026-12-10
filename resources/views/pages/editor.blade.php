@@ -8,8 +8,8 @@
               <!-- Component Selector -->
               <div class="bg-white rounded-lg shadow-md p-4 mb-4 flex-shrink-0">
                 <div class="flex justify-between items-center mb-2">
-                  <h2 class="text-xl font-bold">Add Component</h2>
-                  <button id="toggle-components" class="text-gray-500 hover:text-gray-700 focus:outline-none">
+                  <h2 class="text-xl font-bold">Add component</h2>
+                  <button id="toggle-components" class="text-light-gray hover:text-black-teal focus:outline-none">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
@@ -99,9 +99,9 @@
                   <!-- Page Title Block (always present) -->
                   <div class="block-item p-4 mb-4 border rounded block-highlight" data-type="pageTitle" data-collapsed="false">
                     <div class="flex justify-between items-center mb-2">
-                      <h3 class="font-bold">Page Title</h3>
+                      <h3 class="font-bold">Page title</h3>
                       <div>
-                        <button class="collapse-toggle text-gray-500 hover:text-gray-700 focus:outline-none mr-2">
+                        <button class="collapse-toggle text-light-gray hover:text-black-teal focus:outline-none mr-2">
                           <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                           </svg>
@@ -115,7 +115,7 @@
                   
                   <!-- Blocks will be added here -->
                   <div id="sortable-blocks" class="min-h-[200px] border-2 border-dashed border-gray-300 p-4 rounded">
-                    <div class="text-center text-gray-500">
+                    <div class="text-center text-light-gray">
                       Add components from the selector above
                     </div>
                   </div>
@@ -133,7 +133,7 @@
                         Download HTML
                       </button>
                     </div>
-                    <button id="update-from-code" class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">Update Preview</button>
+                    <button id="update-from-code" class="px-4 py-2 bg-ada-orange text-white rounded hover:bg-dark-gray">Update Preview</button>
                   </div>
                 </div>
               </div>
@@ -154,12 +154,12 @@
               <div class="flex justify-between items-center mb-2">
                 <h3 class="font-bold">Text</h3>
                 <div class="flex">
-                  <button class="collapse-toggle text-gray-500 hover:text-gray-700 focus:outline-none mr-2">
+                  <button class="collapse-toggle text-light-gray hover:text-black-teal focus:outline-none mr-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  <button class="move-block text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                  <button class="move-block text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                     </svg>
@@ -182,14 +182,14 @@
             <!-- Simplified Card Template -->
             <div id="card-template" class="block-item p-4 mb-4 border rounded block-highlight" data-type="card">
               <div class="flex justify-between items-center mb-2">
-                <h3 class="font-bold">Card Set</h3>
+                <h3 class="font-bold">Card set</h3>
                 <div class="flex">
-                  <button class="collapse-toggle text-gray-500 hover:text-gray-700 focus:outline-none mr-2">
+                  <button class="collapse-toggle text-light-gray hover:text-black-teal focus:outline-none mr-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  <button class="move-block text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                  <button class="move-block text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                     </svg>
@@ -219,7 +219,7 @@
                         <div class="flex justify-between items-center mb-2">
                           <h4 class="text-sm font-medium">Card 1</h4>
                           <div class="flex">
-                            <button class="move-card text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                            <button class="move-card text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                               </svg>
@@ -303,7 +303,7 @@
                       </div>
                     </div>
                     <input type="hidden" class="selected-layout" value="1" data-field="layout">
-                    <p class="text-xs text-gray-500 mt-2">
+                    <p class="text-xs text-light-gray mt-2">
                       Single Column shows cards stacked on all screens.<br>
                       Two Columns shows cards side-by-side on larger screens.
                     </p>
@@ -361,7 +361,7 @@
                   <div class="mb-4 card-icon-container hidden">
                     <label class="block mb-1 text-sm">Icon URL</label>
                     <input type="text" class="block-input w-full p-2 border rounded" placeholder="/content/enforced/your-course-id/your-icon.svg" data-field="card-icon">
-                    <p class="text-xs text-gray-500 mt-1">Full URL to the icon image</p>
+                    <p class="text-xs text-light-gray mt-1">Full URL to the icon image</p>
                   </div>
                 </div>
               </div>
@@ -370,14 +370,14 @@
             <!-- Accordion Template -->
             <div id="accordion-template" class="block-item p-4 mb-4 border rounded block-highlight" data-type="accordion">
               <div class="flex justify-between items-center mb-2">
-                <h3 class="font-bold">Accordion Set</h3>
+                <h3 class="font-bold">Accordion set</h3>
                 <div class="flex">
-                  <button class="collapse-toggle text-gray-500 hover:text-gray-700 focus:outline-none mr-2">
+                  <button class="collapse-toggle text-light-gray hover:text-black-teal focus:outline-none mr-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  <button class="move-block text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                  <button class="move-block text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                     </svg>
@@ -406,7 +406,7 @@
                         <div class="flex justify-between items-center mb-2">
                           <h4 class="text-sm font-medium">Panel 1</h4>
                           <div class="flex">
-                            <button class="move-panel text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                            <button class="move-panel text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                               </svg>
@@ -425,7 +425,7 @@
                         <div class="mb-2 panel-icon-container hidden">
                           <label class="block mb-1 text-sm">Icon URL (optional)</label>
                           <input type="text" class="block-input w-full p-2 border rounded" placeholder="/content/enforced/your-course-id/your-icon.svg" data-field="panel-icon">
-                          <p class="text-xs text-gray-500 mt-1">Full URL to the icon image</p>
+                          <p class="text-xs text-light-gray mt-1">Full URL to the icon image</p>
                         </div>
                         <div class="mb-2">
                           <label class="block mb-1 text-sm">Panel Content</label>
@@ -499,7 +499,7 @@
                       </div>
                     </div>
                     <input type="hidden" class="selected-type" value="standard" data-field="accordion-type">
-                    <p class="mt-2 text-xs text-gray-500">
+                    <p class="mt-2 text-xs text-light-gray">
                       <strong>Note:</strong> Icon accordions require icon URLs for each panel.
                     </p>
                   </div>
@@ -512,12 +512,12 @@
               <div class="flex justify-between items-center mb-2">
                 <h3 class="font-bold">Timeline</h3>
                 <div class="flex">
-                  <button class="collapse-toggle text-gray-500 hover:text-gray-700 focus:outline-none mr-2">
+                  <button class="collapse-toggle text-light-gray hover:text-black-teal focus:outline-none mr-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  <button class="move-block text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                  <button class="move-block text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                     </svg>
@@ -563,9 +563,9 @@
                       <!-- Initial timeline item -->
                       <div class="timeline-item mb-2 p-2 border rounded bg-gray-50">
                         <div class="flex justify-between items-center mb-2">
-                          <h4 class="text-sm font-medium">Timeline Item 1</h4>
+                          <h4 class="text-sm font-medium">Timeline item 1</h4>
                           <div class="flex">
-                            <button class="move-timeline-item text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                            <button class="move-timeline-item text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                               </svg>
@@ -595,7 +595,7 @@
                               <div class="flex justify-between items-center mb-2">
                                 <h5 class="text-xs font-medium">Card 1</h5>
                                 <div class="flex">
-                                  <button class="move-timeline-card text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                                  <button class="move-timeline-card text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                                     </svg>
@@ -620,7 +620,7 @@
                               </div>
                             </div>
                           </div>
-                          <button class="add-timeline-card mt-2 px-3 py-1 bg-gray-200 text-gray-700 rounded text-sm hover:bg-gray-300 focus:outline-none flex items-center">
+                          <button class="add-timeline-card mt-2 px-3 py-1 bg-gray-200 text-black-teal rounded text-sm hover:bg-gray-300 focus:outline-none flex items-center">
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
                               <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
                             </svg>
@@ -685,7 +685,7 @@
                       </div>
                     </div>
                     <input type="hidden" class="selected-layout" value="1" data-field="layout">
-                    <p class="text-xs text-gray-500 mt-2">
+                    <p class="text-xs text-light-gray mt-2">
                       Single Column shows cards stacked on all screens.<br>
                       Two Columns shows cards side-by-side on larger screens.
                     </p>
@@ -704,12 +704,12 @@
               <div class="flex justify-between items-center mb-2">
                 <h3 class="font-bold">Tabs</h3>
                 <div class="flex">
-                  <button class="collapse-toggle text-gray-500 hover:text-gray-700 focus:outline-none mr-2">
+                  <button class="collapse-toggle text-light-gray hover:text-black-teal focus:outline-none mr-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  <button class="move-block text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                  <button class="move-block text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                     </svg>
@@ -731,7 +731,7 @@
                         <div class="flex justify-between items-center mb-2">
                           <h4 class="text-sm font-medium">Tab 1</h4>
                           <div class="flex">
-                            <button class="move-tab text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                            <button class="move-tab text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                               </svg>
@@ -746,7 +746,7 @@
                         <div class="mb-2">
                           <label class="block mb-1 text-sm">Tab Title</label>
                           <input type="text" class="block-input w-full p-2 border rounded" value="Tab 1" data-field="tab-title">
-                          <p class="text-xs text-gray-500 mt-1">Keep titles short (2-3 words recommended)</p>
+                          <p class="text-xs text-light-gray mt-1">Keep titles short (2-3 words recommended)</p>
                         </div>
                         <div class="mb-2">
                           <label class="block mb-1 text-sm">Tab Content</label>
@@ -763,7 +763,7 @@
                       </svg>
                       Add Tab
                     </button>
-                    <p class="text-xs text-gray-500 mt-2">
+                    <p class="text-xs text-light-gray mt-2">
                       <strong>Note:</strong> Limit the number of tabs to 6 or fewer. If more tabs are necessary, consider an alternative formatting option.
                     </p>
                   </div>
@@ -776,12 +776,12 @@
               <div class="flex justify-between items-center mb-2">
                 <h3 class="font-bold">Table</h3>
                 <div class="flex">
-                  <button class="collapse-toggle text-gray-500 hover:text-gray-700 focus:outline-none mr-2">
+                  <button class="collapse-toggle text-light-gray hover:text-black-teal focus:outline-none mr-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  <button class="move-block text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                  <button class="move-block text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                     </svg>
@@ -845,7 +845,7 @@
                           <div class="flex justify-between items-center mb-2">
                             <h4 class="text-sm font-medium">Row 1</h4>
                             <div class="flex">
-                              <button class="move-row text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                              <button class="move-row text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                                 </svg>
@@ -916,12 +916,12 @@
               <div class="flex justify-between items-center mb-2">
                 <h3 class="font-bold">Video</h3>
                 <div class="flex">
-                  <button class="collapse-toggle text-gray-500 hover:text-gray-700 focus:outline-none mr-2">
+                  <button class="collapse-toggle text-light-gray hover:text-black-teal focus:outline-none mr-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  <button class="move-block text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                  <button class="move-block text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                     </svg>
@@ -968,7 +968,7 @@
                     <div class="mb-4 youtube-input">
                       <label class="block mb-1 text-sm">YouTube Embed URL</label>
                       <input type="text" class="block-input w-full p-2 border rounded" value="https://www.youtube.com/embed/cjk5HXc-iSg" placeholder="https://www.youtube.com/embed/VIDEO_ID" data-field="youtube-url">
-                      <p class="text-xs text-gray-500 mt-1">
+                      <p class="text-xs text-light-gray mt-1">
                         Get this from YouTube: Share > Embed > Copy only the src URL
                       </p>
                     </div>
@@ -977,7 +977,7 @@
                       <textarea class="block-input w-full p-2 border rounded" rows="4" placeholder='<iframe title="..." src="https://michiganvirtual.video.yuja.com/..." frameborder="0" allowfullscreen></iframe>' data-field="yuja-code">
             <iframe title="Embedded Media titled: Icon Color Change Tutorial" src="https://michiganvirtual.video.yuja.com/V/Video?v=9988343&node=43658823&a=135111809&preload=false" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen loading="lazy"></iframe>
                       </textarea>
-                      <p class="text-xs text-gray-500 mt-1">
+                      <p class="text-xs text-light-gray mt-1">
                         Paste the full iframe embed code from YuJa
                       </p>
                     </div>
@@ -1003,12 +1003,12 @@
               <div class="flex justify-between items-center mb-2">
                 <h3 class="font-bold">Image</h3>
                 <div class="flex">
-                  <button class="collapse-toggle text-gray-500 hover:text-gray-700 focus:outline-none mr-2">
+                  <button class="collapse-toggle text-light-gray hover:text-black-teal focus:outline-none mr-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  <button class="move-block text-gray-500 hover:text-gray-700 focus:outline-none mr-2 cursor-move" title="Drag to reorder">
+                  <button class="move-block text-light-gray hover:text-black-teal focus:outline-none mr-2 cursor-move" title="Drag to reorder">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
                     </svg>
@@ -1032,18 +1032,18 @@
                   <div class="mb-4">
                     <label class="block mb-2">Image URL</label>
                     <input type="text" class="block-input w-full p-2 border rounded mb-2" placeholder="/content/enforced/your-course-id/your-image.jpg" data-field="image-url">
-                    <p class="text-xs text-gray-500 mb-4">
+                    <p class="text-xs text-light-gray mb-4">
                       Enter the full path to your image in the course files.
                       <br>Example: /content/enforced/your-course-id/your-image.jpg
                     </p>
                     
                     <label class="block mb-2">Alt Text</label>
                     <input type="text" class="block-input w-full p-2 border rounded mb-2" placeholder="Describe the image" value="Placeholder Image" data-field="image-alt">
-                    <p class="text-xs text-gray-500 mb-4">Provide a description of the image for screen readers</p>
+                    <p class="text-xs text-light-gray mb-4">Provide a description of the image for screen readers</p>
                     
                     <label class="block mb-2">Image Attribution (optional)</label>
                     <input type="text" class="block-input w-full p-2 border rounded mb-2" placeholder="Source or credit information" value="Image Attribution" data-field="image-attribution">
-                    <p class="text-xs text-gray-500">Leave blank if no attribution is needed</p>
+                    <p class="text-xs text-light-gray">Leave blank if no attribution is needed</p>
                   </div>
                 </div>
           

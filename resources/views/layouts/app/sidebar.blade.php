@@ -17,7 +17,7 @@
             <flux:sidebar.nav>
                 <flux:sidebar.group :heading="__('')" class="grid">
                     <flux:sidebar.item icon="home" :href="route('home')" :current="request()->routeIs('home')" wire:navigate>
-                        {{ __('All Pages') }}
+                        {{ __('All pages') }}
                     </flux:sidebar.item>
                    {{--  <flux:sidebar.item icon="document-plus" :href="route('pages.create')" :current="request()->routeIs('pages.create')" wire:navigate>
                         {{ __('Create New Page') }}
