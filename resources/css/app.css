@@ -32,6 +32,12 @@
 /* Michigan Virtual brand font. Loaded in partials/head.blade.php. */
 @theme {
     --font-sans: 'Figtree', 'Roboto', 'Noto Sans', 'Helvetica', 'Aptos', ui-sans-serif, system-ui, sans-serif;
+
+    /* Flux accent: primary buttons, links, focus rings. A11y Orange is the brand
+       CTA color that passes contrast on white (regular Orange #f7941e doesn't). */
+    --color-accent: #a84c2a;
+    --color-accent-content: #a84c2a;
+    --color-accent-foreground: #ffffff;
 }
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -1123,12 +1129,16 @@ body {
 }
 
 
-button, .block-highlight h3, #sortable-blocks h4, #sortable-blocks label, #sortable-blocks span {
-  color: #091d20;
-}
+/* Default text colors. In the base layer so utility classes (text-red-600 on a
+   delete button, text-gray-500 hints) still win over these element defaults. */
+@layer base {
+  button, .block-highlight h3, #sortable-blocks h4, #sortable-blocks label, #sortable-blocks span {
+    color: #091d20;
+  }
 
-input, h2, p, textarea {
-  @apply text-black-teal;
+  input, h2, p, textarea {
+    @apply text-black-teal;
+  }
 }
 
 .rich-text-editor {
@@ -1148,6 +1158,49 @@ a[data-flux-sidebar-brand=""] div {
 }
 ui-sidebar-toggle svg {
   @apply text-white;
+}
+
+/* Sidebar on the Deep Teal background: Flux's light-mode grays are unreadable
+   there, so use white text with a subtle white hover. */
+[data-flux-sidebar-item]:not([data-current]) {
+  color: rgb(255 255 255 / 0.8);
+}
+
+[data-flux-sidebar-item]:not([data-current]):hover {
+  color: #ffffff;
+  background-color: rgb(255 255 255 / 0.1);
+}
+
+/* Profile button (bottom left): full width, separated from the nav, white name. */
+ui-sidebar ui-dropdown:has(> [data-flux-sidebar-profile]) {
+  display: block;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgb(255 255 255 / 0.15);
+}
+
+[data-flux-sidebar-profile] {
+  width: 100%;
+  padding: 0.375rem;
+  border-radius: 0.5rem;
+}
+
+[data-flux-sidebar-profile]:hover,
+[data-flux-sidebar-profile][aria-expanded="true"] {
+  background-color: rgb(255 255 255 / 0.1);
+}
+
+[data-flux-sidebar-profile] > span {
+  color: #ffffff;
+}
+
+[data-flux-sidebar-profile] svg {
+  color: rgb(255 255 255 / 0.7);
+}
+
+[data-flux-sidebar-profile] [data-flux-avatar] {
+  background-color: #c7dee0; /* Bright Teal */
+  color: #093c44;            /* Deep Teal */
+  font-weight: 600;
 }
 
 button#save-page {
