@@ -1,6 +1,6 @@
 {
   "resources/css/app.css": {
-    "file": "assets/app-DEe7NSrj.css",
+    "file": "assets/app-D0z304Cy.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -13,7 +13,7 @@
     "src": "resources/images/mv-bg-grad.svg"
   },
   "resources/js/app.js": {
-    "file": "assets/app-BTpUwBq-.js",
+    "file": "assets/app-M28ow9-c.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true

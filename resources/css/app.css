@@ -1203,8 +1203,30 @@ ui-sidebar ui-dropdown:has(> [data-flux-sidebar-profile]) {
   font-weight: 600;
 }
 
-button#save-page {
+/* Brand: Deep Teal for headings in the app UI (Flux headings, e.g. settings and auth). */
+[data-flux-heading] {
+  @apply text-deep-teal;
+}
+
+/* App UI buttons (not used in generated page output).
+   Primary = call to action in A11y Orange (white text passes AA; regular Orange doesn't).
+   Secondary = Dark Teal. Outline = Dark Teal on white. */
+.mv-btn-primary,
+.mv-btn-secondary,
+.mv-btn-outline {
+  @apply inline-flex items-center justify-center rounded px-4 py-2 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-teal disabled:opacity-60 disabled:cursor-not-allowed;
+}
+.mv-btn-primary {
   @apply bg-ada-orange text-white hover:bg-dark-gray;
+}
+.mv-btn-secondary {
+  @apply bg-dark-teal text-white hover:bg-deep-teal;
+}
+.mv-btn-outline {
+  @apply border border-dark-teal bg-white text-dark-teal hover:bg-white-teal;
+}
+.mv-btn-sm {
+  @apply px-3 py-1 text-sm;
 }
 
 /* Michigan Virtual brand gradient background (matches the michiganvirtual.org/brand
