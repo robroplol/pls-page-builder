@@ -2,16 +2,22 @@
 
 namespace App\Models;
 
+use App\Enums\Role;
+use App\Notifications\UserInvitation;
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
+use Database\Factories\UserFactory;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Illuminate\Support\Facades\Password;
 use Illuminate\Support\Str;
 use Laravel\Fortify\TwoFactorAuthenticatable;
 
 class User extends Authenticatable
 {
-    /** @use HasFactory<\Database\Factories\UserFactory> */
+    /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable, TwoFactorAuthenticatable;
 
     /**
@@ -47,7 +53,57 @@ class User extends Authenticatable
         return [
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
+            'role' => Role::class,
+            'invited_at' => 'datetime',
         ];
+    }
+
+    public function pages(): HasMany
+    {
+        return $this->hasMany(Page::class);
+    }
+
+    /**
+     * Role is not mass assignable on purpose: set it explicitly
+     * (admin user management or the user:role command).
+     */
+    public function isAdmin(): bool
+    {
+        return $this->role === Role::Admin;
+    }
+
+    public function scopeAdmins(Builder $query): void
+    {
+        $query->where('role', Role::Admin);
+    }
+
+    /**
+     * True if this user is the only admin, so removing their admin role
+     * (or deleting them) would leave nobody able to manage users.
+     */
+    public function isLastAdmin(): bool
+    {
+        return $this->isAdmin() && static::admins()->count() === 1;
+    }
+
+    /**
+     * Invited users have no usable password until they accept the invite.
+     */
+    public function hasPendingInvite(): bool
+    {
+        return $this->invited_at !== null;
+    }
+
+    /**
+     * Email a link to set a password (valid 7 days, single use).
+     */
+    public function sendInvitation(?User $invitedBy = null): void
+    {
+        $this->forceFill(['invited_at' => now()])->save();
+
+        $token = Password::broker('invites')->createToken($this);
+
+        $this->notify(new UserInvitation($token, $invitedBy));
     }
 
     /**

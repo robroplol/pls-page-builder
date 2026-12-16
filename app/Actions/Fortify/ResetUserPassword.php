@@ -24,6 +24,7 @@ class ResetUserPassword implements ResetsUserPasswords
 
         $user->forceFill([
             'password' => $input['password'],
+            'invited_at' => null, // setting a password this way also completes an invite
         ])->save();
     }
 }

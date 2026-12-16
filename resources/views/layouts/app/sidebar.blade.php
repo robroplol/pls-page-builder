@@ -20,6 +20,11 @@
                     <flux:sidebar.item icon="home" :href="route('home')" :current="request()->routeIs('home')" wire:navigate>
                         {{ __('All Pages') }}
                     </flux:sidebar.item>
+                    @can('manage-users')
+                        <flux:sidebar.item icon="users" :href="route('admin.users.index')" :current="request()->routeIs('admin.users.*')" wire:navigate>
+                            {{ __('Users') }}
+                        </flux:sidebar.item>
+                    @endcan
                    {{--  <flux:sidebar.item icon="document-plus" :href="route('pages.create')" :current="request()->routeIs('pages.create')" wire:navigate>
                         {{ __('Create New Page') }}
                     </flux:sidebar.item>--}}

@@ -3,11 +3,13 @@
 namespace App\Providers;
 
 use App\Mail\Transport\GraphTransport;
+use App\Models\User;
 use Carbon\CarbonImmutable;
 use Illuminate\Auth\Notifications\ResetPassword;
 use Illuminate\Notifications\Messages\MailMessage;
 use Illuminate\Support\Facades\Date;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
@@ -33,6 +35,9 @@ class AppServiceProvider extends ServiceProvider
         }
         $this->configureDefaults();
         $this->configureMail();
+
+        // Admins manage users and roles.
+        Gate::define('manage-users', fn (User $user): bool => $user->isAdmin());
     }
 
     protected function configureMail(): void

@@ -19,6 +19,12 @@ new class extends Component {
             'password' => $this->currentPasswordRules(),
         ]);
 
+        if (Auth::user()->isLastAdmin()) {
+            $this->addError('password', __('You are the only admin. Make someone else an admin before deleting your account.'));
+
+            return;
+        }
+
         tap(Auth::user(), $logout(...))->delete();
 
         $this->redirect('/', navigate: true);

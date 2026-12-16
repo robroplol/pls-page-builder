@@ -99,6 +99,14 @@ return [
             'expire' => 30, // minutes
             'throttle' => 60,
         ],
+
+        // Invites from admins: own token table, longer expiry (7 days).
+        'invites' => [
+            'provider' => 'users',
+            'table' => 'user_invitation_tokens',
+            'expire' => 60 * 24 * 7, // minutes
+            'throttle' => 0,
+        ],
     ],
 
     /*

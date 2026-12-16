@@ -37,6 +37,11 @@ return [
         'sender' => env('GRAPH_MAIL_SENDER', 'no-reply@mivu.org'),
     ],
 
+    // Where "Request access" form submissions are emailed.
+    'access_requests' => [
+        'to' => env('ACCESS_REQUEST_EMAIL', 'rrop@michiganvirtual.org'),
+    ],
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),

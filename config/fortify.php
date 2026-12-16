@@ -144,7 +144,7 @@ return [
     */
 
     'features' => [
-        Features::registration(),
+        // Registration is off: people use the Request access form and admins invite them.
         Features::resetPasswords(),
         Features::emailVerification(),
         Features::twoFactorAuthentication([
