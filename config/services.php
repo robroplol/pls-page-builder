@@ -28,6 +28,15 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    // Outbound mail through Microsoft Graph (see App\Mail\Transport\GraphTransport).
+    // The AZURE_* values are App Service settings; never commit them.
+    'graph_mail' => [
+        'tenant_id' => env('AZURE_TENANT_ID'),
+        'client_id' => env('AZURE_CLIENT_ID'),
+        'client_secret' => env('AZURE_CLIENT_SECRET'),
+        'sender' => env('GRAPH_MAIL_SENDER', 'no-reply@mivu.org'),
+    ],
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),
