@@ -11,12 +11,15 @@ class PageController extends Controller
 {
     public function index(): View
     {
+        // Admins see every page (with an Owner column); editors see only their own.
+        $showOwner = auth()->user()->isAdmin();
+
         $pages = Page::with('user')
-            ->where('user_id', auth()->id())
+            ->unless($showOwner, fn ($query) => $query->where('user_id', auth()->id()))
             ->latest()
             ->paginate(15);
 
-        return view('pages.index', compact('pages'));
+        return view('pages.index', compact('pages', 'showOwner'));
     }
 
     public function create(): View

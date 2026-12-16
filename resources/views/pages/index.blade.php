@@ -22,6 +22,9 @@
                     <thead class="bg-white-teal border-b-2 border-green">
                         <tr>
                             <th class="px-6 py-3 text-left text-xs font-semibold text-deep-teal uppercase tracking-wide">Title</th>
+                            @if($showOwner)
+                                <th class="px-6 py-3 text-left text-xs font-semibold text-deep-teal uppercase tracking-wide">Owner</th>
+                            @endif
                             <th class="px-6 py-3 text-left text-xs font-semibold text-deep-teal uppercase tracking-wide">Last Modified</th>
                             <th class="px-6 py-3 text-left text-xs font-semibold text-deep-teal uppercase tracking-wide">Actions</th>
                         </tr>
@@ -33,6 +36,17 @@
                                     <div class="text-sm font-semibold text-black-teal">{{ $page->title }}</div>
                                     <div class="text-sm text-light-gray">{{ $page->slug }}</div>
                                 </td>
+                                @if($showOwner)
+                                    <td class="px-6 py-4 text-sm text-black-teal">
+                                        @if($page->user_id === auth()->id())
+                                            You
+                                        @elseif($page->user)
+                                            {{ $page->user->name }}
+                                        @else
+                                            <span class="italic text-light-gray">No owner</span>
+                                        @endif
+                                    </td>
+                                @endif
                                 <td class="px-6 py-4 text-light-gray">
                                     {{ $page->updated_at->diffForHumans() }}
                                 </td>
