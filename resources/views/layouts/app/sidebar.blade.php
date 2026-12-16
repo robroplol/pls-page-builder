@@ -6,11 +6,12 @@
     <body class="min-h-screen bg-white">
         <flux:sidebar sticky collapsible class="border-e border-zinc-200 bg-deep-teal">
             <flux:sidebar.header>
-                <flux:sidebar.brand
-                href="#"
-                logo="../icon.png"
-                name="PLS Page Builder"
-            />
+                <flux:sidebar.brand :href="route('home')" name="PLS Page Builder" wire:navigate>
+                    {{-- White tile so the teal mark stays visible on the Deep Teal sidebar. --}}
+                    <x-slot name="logo" class="size-8 rounded-md bg-white p-1">
+                        <x-app-logo-icon class="size-6" />
+                    </x-slot>
+                </flux:sidebar.brand>
                 <flux:sidebar.collapse class="in-data-flux-sidebar-on-desktop:not-in-data-flux-sidebar-collapsed-desktop:-mr-2" />
             </flux:sidebar.header>
 

@@ -4976,9 +4976,10 @@ ${imageAttribution ? `<p class="text-sm">${imageAttribution}</p>` : ''}</div>`;
     function showNotification(message, type = 'info') {
         const notification = document.createElement('div');
         notification.className = `fixed top-4 right-4 px-6 py-3 rounded shadow-lg z-50 ${
-            type === 'success' ? 'bg-green-500' : 
-            type === 'error' ? 'bg-red-500' : 
-            'bg-blue-500'
+            // Brand colors that pass AA with white text
+            type === 'success' ? 'bg-ada-green' :
+            type === 'error' ? 'bg-red-700' :
+            'bg-dark-teal'
         } text-white`;
         notification.textContent = message;
         

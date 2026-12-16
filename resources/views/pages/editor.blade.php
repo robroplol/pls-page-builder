@@ -8,7 +8,7 @@
               <!-- Component Selector -->
               <div class="bg-white rounded-lg shadow-md p-4 mb-4 flex-shrink-0">
                 <div class="flex justify-between items-center mb-2">
-                  <h2 class="text-xl font-bold">Add Component</h2>
+                  <h2 class="text-xl font-bold text-deep-teal">Add Component</h2>
                   <button id="toggle-components" class="text-gray-500 hover:text-gray-700 focus:outline-none">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
@@ -16,66 +16,66 @@
                   </button>
                 </div>
                 <div id="component-grid" class="grid grid-cols-2 gap-2">
-                  <button class="component-btn p-2 border rounded hover:bg-blue-50" data-type="text">
+                  <button class="component-btn p-2 border rounded hover:bg-white-teal hover:border-dark-teal" data-type="text">
                     <div class="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-dark-teal" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd" />
                       </svg>
                       Text
                     </div>
                   </button>
-                  <button class="component-btn p-2 border rounded hover:bg-blue-50" data-type="card">
+                  <button class="component-btn p-2 border rounded hover:bg-white-teal hover:border-dark-teal" data-type="card">
                     <div class="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-dark-teal" viewBox="0 0 20 20" fill="currentColor">
                         <path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z" />
                         <path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z" clip-rule="evenodd" />
                       </svg>
                       Card
                     </div>
                   </button>
-                  <button class="component-btn p-2 border rounded hover:bg-blue-50" data-type="accordion">
+                  <button class="component-btn p-2 border rounded hover:bg-white-teal hover:border-dark-teal" data-type="accordion">
                     <div class="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-dark-teal" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M3 7a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 11a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd" />
                       </svg>
                       Accordion
                     </div>
                   </button>
-                  <button class="component-btn p-2 border rounded hover:bg-blue-50" data-type="image">
+                  <button class="component-btn p-2 border rounded hover:bg-white-teal hover:border-dark-teal" data-type="image">
                     <div class="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-dark-teal" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clip-rule="evenodd" />
                       </svg>
                       Image
                     </div>
                   </button>
-                  <button class="component-btn p-2 border rounded hover:bg-blue-50" data-type="table">
+                  <button class="component-btn p-2 border rounded hover:bg-white-teal hover:border-dark-teal" data-type="table">
                     <div class="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-dark-teal" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M5 4a3 3 0 00-3 3v6a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3H5zm-1 9v-1h5v2H5a1 1 0 01-1-1zm7 1h4a1 1 0 001-1v-1h-5v2zm0-4h5V8h-5v2zM9 8H4v2h5V8z" clip-rule="evenodd" />
                       </svg>
                       Table
                     </div>
                   </button>
-                  <button class="component-btn p-2 border rounded hover:bg-blue-50" data-type="video">
+                  <button class="component-btn p-2 border rounded hover:bg-white-teal hover:border-dark-teal" data-type="video">
                     <div class="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-dark-teal" viewBox="0 0 20 20" fill="currentColor">
                         <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14.553 7.106A1 1 0 0014 8v4a1 1 0 00.553.894l2 1A1 1 0 0018 13V7a1 1 0 00-1.447-.894l-2 1z" />
                       </svg>
                       Video
                     </div>
                   </button>
-                  <button class="component-btn p-2 border rounded hover:bg-blue-50" data-type="timeline">
+                  <button class="component-btn p-2 border rounded hover:bg-white-teal hover:border-dark-teal" data-type="timeline">
                     <div class="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-dark-teal" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" />
                       </svg>
                       Timeline
                     </div>
                   </button>
-                  <button class="component-btn p-2 border rounded hover:bg-blue-50" data-type="tabs">
+                  <button class="component-btn p-2 border rounded hover:bg-white-teal hover:border-dark-teal" data-type="tabs">
                     <div class="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1 text-dark-teal" viewBox="0 0 20 20" fill="currentColor">
                         <path d="M7 3a1 1 0 000 2h6a1 1 0 100-2H7zM4 7a1 1 0 011-1h10a1 1 0 110 2H5a1 1 0 01-1-1zM2 11a2 2 0 012-2h12a2 2 0 012 2v4a2 2 0 01-2 2H4a2 2 0 01-2-2v-4z" />
                       </svg>
                       Tabs
@@ -126,14 +126,14 @@
                   <textarea id="html-code" class="code-editor w-full p-4 border rounded flex-grow" spellcheck="false"></textarea>
                   <div class="mt-4 flex justify-between">
                     <div>
-                      <button id="copy-html" class="px-4 py-2 bg-gray-600 text-white rounded hover:bg-gray-700 mr-2">
+                      <button id="copy-html" class="mv-btn-outline mr-2">
                         Copy HTML
                       </button>
-                      <button id="download-html" class="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700">
+                      <button id="download-html" class="mv-btn-secondary">
                         Download HTML
                       </button>
                     </div>
-                    <button id="update-from-code" class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">Update Preview</button>
+                    <button id="update-from-code" class="mv-btn-primary">Update Preview</button>
                   </div>
                 </div>
               </div>
@@ -141,7 +141,7 @@
             
             <!-- Right Panel: Preview -->
             <div class="w-full md:w-2/3 bg-white rounded-lg shadow-md p-4 flex flex-col h-full overflow-hidden">
-              <h2 class="text-xl font-bold mb-4 flex-shrink-0">Preview</h2>
+              <h2 class="text-xl font-bold mb-4 flex-shrink-0 text-deep-teal">Preview</h2>
               <div class="border rounded flex-grow overflow-hidden">
                 <iframe id="preview-frame" class="preview-frame h-full" title="Page Preview"></iframe>
               </div>
@@ -244,7 +244,7 @@
                         </div>
                       </div>
                     </div>
-                    <button class="add-card-btn mt-2 px-3 py-1 bg-blue-500 text-white rounded text-sm hover:bg-blue-600 focus:outline-none flex items-center">
+                    <button class="add-card-btn mt-2 px-3 py-1 bg-dark-teal text-white rounded text-sm hover:bg-deep-teal focus:outline-none flex items-center">
                       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
                       </svg>
@@ -436,7 +436,7 @@
                         </div>
                       </div>
                     </div>
-                    <button class="add-panel-btn mt-2 px-3 py-1 bg-blue-500 text-white rounded text-sm hover:bg-blue-600 focus:outline-none flex items-center">
+                    <button class="add-panel-btn mt-2 px-3 py-1 bg-dark-teal text-white rounded text-sm hover:bg-deep-teal focus:outline-none flex items-center">
                       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
                       </svg>
@@ -629,7 +629,7 @@
                         </div>
                       </div>
                     </div>
-                    <button class="add-timeline-item mt-2 px-3 py-1 bg-blue-500 text-white rounded text-sm hover:bg-blue-600 focus:outline-none flex items-center">
+                    <button class="add-timeline-item mt-2 px-3 py-1 bg-dark-teal text-white rounded text-sm hover:bg-deep-teal focus:outline-none flex items-center">
                       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
                       </svg>
@@ -757,7 +757,7 @@
                         </div>
                       </div>
                     </div>
-                    <button class="add-tab-btn mt-2 px-3 py-1 bg-blue-500 text-white rounded text-sm hover:bg-blue-600 focus:outline-none flex items-center">
+                    <button class="add-tab-btn mt-2 px-3 py-1 bg-dark-teal text-white rounded text-sm hover:bg-deep-teal focus:outline-none flex items-center">
                       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
                       </svg>
@@ -869,7 +869,7 @@
                           </div>
                         </div>
                       </div>
-                      <button class="add-row-btn mt-2 px-3 py-1 bg-blue-500 text-white rounded text-sm hover:bg-blue-600 focus:outline-none flex items-center">
+                      <button class="add-row-btn mt-2 px-3 py-1 bg-dark-teal text-white rounded text-sm hover:bg-deep-teal focus:outline-none flex items-center">
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
                           <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
                         </svg>
@@ -955,7 +955,7 @@
                       </div>
                       <div class="video-type-option p-3 border rounded flex flex-col items-center cursor-pointer" data-type="yuja">
                         <div class="w-full h-16 bg-gray-200 mb-2 rounded flex items-center justify-center">
-                          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" viewBox="0 0 24 24" fill="currentColor">
+                          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-dark-teal" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 2c5.514 0 10 4.486 10 10s-4.486 10-10 10-10-4.486-10-10 4.486-10 10-10zm0 18c4.411 0 8-3.589 8-8s-3.589-8-8-8-8 3.589-8 8 3.589 8 8 8zm-3-11c.828 0 1.5.672 1.5 1.5s-.672 1.5-1.5 1.5-1.5-.672-1.5-1.5.672-1.5 1.5-1.5zm6 0c.828 0 1.5.672 1.5 1.5s-.672 1.5-1.5 1.5-1.5-.672-1.5-1.5.672-1.5 1.5-1.5zm-9.5 5h14v1h-14v-1z"/>
                           </svg>
                         </div>

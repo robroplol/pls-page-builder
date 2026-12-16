@@ -1,53 +1,53 @@
 <x-layouts::app :title="__('All Pages')">
     <div class="p-6">
         <div class="flex justify-between items-center mb-6">
-            <h1 class="text-3xl font-bold text-black-teal">All Pages</h1>
-            <a href="{{ route('pages.create') }}" class="px-4 py-2 bg-ada-orange text-white rounded hover:bg-blue-700">
+            <h1 class="text-3xl font-bold text-deep-teal">All Pages</h1>
+            <a href="{{ route('pages.create') }}" class="mv-btn-primary">
                 Create New Page
             </a>
         </div>
 
         @if(session('success'))
-            <div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mb-4">
+            <div class="bg-white-teal border-l-4 border-green text-black-teal px-4 py-3 rounded mb-4" role="status">
                 {{ session('success') }}
             </div>
         @endif
 
         @if($pages->isEmpty())
             <div class="bg-white rounded-lg shadow-md p-8 text-center">
-                <p class="text-gray-600 mb-4">No pages created yet.</p>
-                <a href="{{ route('pages.create') }}" class="inline-block px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">
+                <p class="text-light-gray mb-4">No pages created yet.</p>
+                <a href="{{ route('pages.create') }}" class="mv-btn-primary inline-block">
                     Create Your First Page
                 </a>
             </div>
         @else
             <div class="bg-white rounded-lg shadow-md overflow-hidden">
                 <table class="min-w-full divide-y divide-gray-200">
-                    <thead class="bg-gray-50">
+                    <thead class="bg-white-teal border-b-2 border-green">
                         <tr>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Title</th>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Last Modified</th>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Actions</th>
+                            <th class="px-6 py-3 text-left text-xs font-semibold text-deep-teal uppercase tracking-wide">Title</th>
+                            <th class="px-6 py-3 text-left text-xs font-semibold text-deep-teal uppercase tracking-wide">Last Modified</th>
+                            <th class="px-6 py-3 text-left text-xs font-semibold text-deep-teal uppercase tracking-wide">Actions</th>
                         </tr>
                     </thead>
                     <tbody class="bg-white divide-y divide-gray-200">
                         @foreach($pages as $page)
                             <tr>
                                 <td class="px-6 py-4">
-                                    <div class="text-sm font-medium text-gray-900">{{ $page->title }}</div>
-                                    <div class="text-sm text-gray-500">{{ $page->slug }}</div>
+                                    <div class="text-sm font-semibold text-black-teal">{{ $page->title }}</div>
+                                    <div class="text-sm text-light-gray">{{ $page->slug }}</div>
                                 </td>
-                                <td class="px-6 py-4 text-gray-500">
+                                <td class="px-6 py-4 text-light-gray">
                                     {{ $page->updated_at->diffForHumans() }}
                                 </td>
                                 <td class="px-6 py-4 whitespace-nowrap">
-                                    <a href="{{ route('pages.edit', $page) }}" class="text-indigo-600 hover:underline mr-4">
+                                    <a href="{{ route('pages.edit', $page) }}" class="font-semibold text-dark-teal hover:text-deep-teal hover:underline mr-4">
                                         Edit
                                     </a>
                                     <form action="{{ route('pages.destroy', $page) }}" method="POST" class="inline">
                                         @csrf
                                         @method('DELETE')
-                                        <button type="submit" class="text-red-600 hover:underline" onclick="return confirm('Delete this page?')">
+                                        <button type="submit" class="font-semibold text-red-700 hover:underline" onclick="return confirm('Delete this page?')">
                                             Delete
                                         </button>
                                     </form>
