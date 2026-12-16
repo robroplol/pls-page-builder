@@ -14,6 +14,17 @@ TRY_FILES='try_files $uri $uri/ /index.php?$query_string;'
 mkdir -p "$(dirname "$LOG")"
 log() { echo "$(date -u '+%Y-%m-%d %H:%M:%S') $*" | tee -a "$LOG"; }
 
+# Zip deploys don't delete old files, so a route/config/view cache from an earlier
+# release can survive and serve stale routes. Clear them on every start (and so on
+# every deploy). Laravel then runs uncached until someone runs optimize again.
+if [ -f "$APP/artisan" ]; then
+    if (cd "$APP" && php artisan optimize:clear) >>"$LOG" 2>&1; then
+        log "laravel caches cleared"
+    else
+        log "WARNING: php artisan optimize:clear failed; see above"
+    fi
+fi
+
 log "startup.sh: configuring $CONF"
 
 if [ ! -f "$CONF" ]; then
