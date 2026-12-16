@@ -1184,6 +1184,14 @@ ui-sidebar ui-dropdown:has(> [data-flux-sidebar-profile]) {
   border-radius: 0.5rem;
 }
 
+/* Collapsed sidebar: the content column is 40px (w-14 minus px-2), the same width as
+   the nav items and the brand. 4px padding around the 32px avatar fills it exactly,
+   so the avatar lines up under the logo tile and the nav icons. */
+[data-flux-sidebar-collapsed-desktop] [data-flux-sidebar-profile] {
+  padding: 0.25rem;
+  justify-content: center;
+}
+
 [data-flux-sidebar-profile]:hover,
 [data-flux-sidebar-profile][aria-expanded="true"] {
   background-color: rgb(255 255 255 / 0.1);

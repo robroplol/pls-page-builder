@@ -16,19 +16,18 @@
             </flux:sidebar.header>
 
             <flux:sidebar.nav>
-                <flux:sidebar.group :heading="__('')" class="grid">
-                    <flux:sidebar.item icon="home" :href="route('home')" :current="request()->routeIs('home')" wire:navigate>
-                        {{ __('All Pages') }}
+                {{-- Items sit directly in the nav: Flux hides every sidebar.group when the sidebar is collapsed. --}}
+                <flux:sidebar.item icon="document-text" :href="route('home')" :current="request()->routeIs('home')" wire:navigate>
+                    {{ __('All Pages') }}
+                </flux:sidebar.item>
+                @can('manage-users')
+                    <flux:sidebar.item icon="users" :href="route('admin.users.index')" :current="request()->routeIs('admin.users.*')" wire:navigate>
+                        {{ __('Users') }}
                     </flux:sidebar.item>
-                    @can('manage-users')
-                        <flux:sidebar.item icon="users" :href="route('admin.users.index')" :current="request()->routeIs('admin.users.*')" wire:navigate>
-                            {{ __('Users') }}
-                        </flux:sidebar.item>
-                    @endcan
-                   {{--  <flux:sidebar.item icon="document-plus" :href="route('pages.create')" :current="request()->routeIs('pages.create')" wire:navigate>
-                        {{ __('Create New Page') }}
-                    </flux:sidebar.item>--}}
-                </flux:sidebar.group>
+                @endcan
+               {{--  <flux:sidebar.item icon="document-plus" :href="route('pages.create')" :current="request()->routeIs('pages.create')" wire:navigate>
+                    {{ __('Create New Page') }}
+                </flux:sidebar.item>--}}
             </flux:sidebar.nav>
 
             <flux:spacer />
