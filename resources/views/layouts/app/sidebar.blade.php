@@ -18,8 +18,13 @@
             <flux:sidebar.nav>
                 {{-- Items sit directly in the nav: Flux hides every sidebar.group when the sidebar is collapsed. --}}
                 <flux:sidebar.item icon="document-text" :href="route('home')" :current="request()->routeIs('home')" wire:navigate>
-                    {{ __('All Pages') }}
+                    {{ __('My Pages') }}
                 </flux:sidebar.item>
+                @can('view-all-pages')
+                    <flux:sidebar.item icon="document-duplicate" :href="route('pages.all')" :current="request()->routeIs('pages.all')" wire:navigate>
+                        {{ __('All Pages') }}
+                    </flux:sidebar.item>
+                @endcan
                 @can('manage-users')
                     <flux:sidebar.item icon="users" :href="route('admin.users.index')" :current="request()->routeIs('admin.users.*')" wire:navigate>
                         {{ __('Users') }}

@@ -2,7 +2,7 @@
     <div class="p-4">
         <div class="mb-4 flex justify-between items-center">
             <a href="{{ route('home') }}" class="font-semibold text-dark-teal hover:text-deep-teal hover:underline">
-                ← Back to All Pages
+                ← Back to My Pages
             </a>
             <button id="save-page" class="mv-btn-primary">
                 Create Page

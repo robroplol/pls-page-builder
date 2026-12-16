@@ -37,6 +37,7 @@ Route::middleware(['auth', 'can:manage-users'])->prefix('admin/users')->name('ad
 // Page access is checked by App\Policies\PagePolicy: editors only their own, admins any.
 Route::middleware(['auth'])->name('pages.')->group(function () {
     Route::get('/create', [PageController::class, 'create'])->name('create');
+    Route::get('/all-pages', [PageController::class, 'all'])->middleware('can:view-all-pages')->name('all');
     Route::get('/{page}/edit', [PageController::class, 'edit'])->middleware('can:update,page')->name('edit');
     Route::delete('/{page}', [PageController::class, 'destroy'])->middleware('can:delete,page')->name('destroy');
 });

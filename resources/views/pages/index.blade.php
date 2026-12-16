@@ -1,7 +1,7 @@
-<x-layouts::app :title="__('All Pages')">
+<x-layouts::app :title="$heading">
     <div class="p-6">
         <div class="flex justify-between items-center mb-6">
-            <h1 class="text-3xl font-bold text-deep-teal">All Pages</h1>
+            <h1 class="text-3xl font-bold text-deep-teal">{{ $heading }}</h1>
             <a href="{{ route('pages.create') }}" class="mv-btn-primary">
                 Create New Page
             </a>
@@ -11,7 +11,7 @@
 
         @if($pages->isEmpty())
             <div class="bg-white rounded-lg shadow-md p-8 text-center">
-                <p class="text-light-gray mb-4">No pages created yet.</p>
+                <p class="text-light-gray mb-4">{{ $showOwner ? 'Nobody has created a page yet.' : 'You haven\'t created any pages yet.' }}</p>
                 <a href="{{ route('pages.create') }}" class="mv-btn-primary inline-block">
                     Create Your First Page
                 </a>

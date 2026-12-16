@@ -38,6 +38,7 @@ class AppServiceProvider extends ServiceProvider
 
         // Admins manage users and roles.
         Gate::define('manage-users', fn (User $user): bool => $user->isAdmin());
+        Gate::define('view-all-pages', fn (User $user): bool => $user->isAdmin());
     }
 
     protected function configureMail(): void

@@ -1,8 +1,10 @@
 <x-layouts::app :title="__('Edit Page - ' . $page->title)" class="">
     <div class="p-4" data-page-id="{{ $page->id }}">
         <div class="mb-4 flex justify-between items-center">
-            <a href="{{ route('home') }}" class="font-semibold text-dark-teal hover:text-deep-teal hover:underline">
-                ← Back to All Pages
+            {{-- An admin editing someone else's page came from All Pages. --}}
+            @php $backToAll = $page->user_id !== auth()->id() && auth()->user()->can('view-all-pages'); @endphp
+            <a href="{{ $backToAll ? route('pages.all') : route('home') }}" class="font-semibold text-dark-teal hover:text-deep-teal hover:underline">
+                ← Back to {{ $backToAll ? 'All Pages' : 'My Pages' }}
             </a>
             <button id="save-page" class="mv-btn-primary">
                 Save Changes

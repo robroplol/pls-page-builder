@@ -70,15 +70,53 @@ test('editors see only their own pages in the list, with no owner column', funct
         ->assertDontSee('Owner');
 });
 
-test('admins see every page in the list with its owner', function () {
+test('admins see only their own pages on My Pages', function () {
+    $admin = User::factory()->admin()->create();
+    Page::factory()->for($admin)->create(['title' => 'Admin page']);
+    Page::factory()->create(['title' => 'Editor page']);
+
+    $this->actingAs($admin)->get(route('home'))
+        ->assertOk()
+        ->assertSee(['My Pages', 'Admin page'])
+        ->assertDontSee('Editor page')
+        ->assertDontSee('Owner');
+});
+
+test('admins see every page on All Pages with its owner', function () {
     $admin = User::factory()->admin()->create();
     Page::factory()->for($admin)->create(['title' => 'Admin page']);
     Page::factory()->for(User::factory()->create(['name' => 'Ed Itor']))->create(['title' => 'Editor page']);
     Page::factory()->create(['title' => 'Orphan page', 'user_id' => null]);
 
-    $this->actingAs($admin)->get(route('home'))
+    $this->actingAs($admin)->get(route('pages.all'))
         ->assertOk()
         ->assertSee('Owner')
         ->assertSee(['Admin page', 'Editor page', 'Orphan page'])
         ->assertSee(['You', 'Ed Itor', 'No owner']);
+});
+
+test('editors cannot open All Pages or see its link', function () {
+    $editor = User::factory()->create();
+
+    $this->actingAs($editor)->get(route('pages.all'))->assertForbidden();
+    $this->get(route('home'))->assertDontSee(route('pages.all'));
+});
+
+test('deleting from All Pages returns to All Pages', function () {
+    $admin = User::factory()->admin()->create();
+    $page = Page::factory()->create();
+
+    $this->actingAs($admin)
+        ->from(route('pages.all'))
+        ->delete(route('pages.destroy', $page))
+        ->assertRedirect(route('pages.all'));
+});
+
+test('the editor links back to the list the page belongs in', function () {
+    $admin = User::factory()->admin()->create();
+    $own = Page::factory()->for($admin)->create();
+    $other = Page::factory()->create();
+
+    $this->actingAs($admin)->get(route('pages.edit', $own))->assertSee('Back to My Pages');
+    $this->get(route('pages.edit', $other))->assertSee('Back to All Pages');
 });
